@@ -1,0 +1,67 @@
+1.Student Admission Portal,Develop a student admission system that validates:
+● Name should not be empty.
+● Age should be between 17 and 25.
+● Marks should be between 0 and 100.
+● Email should contain @.
+● Phone number should contain exactly 10 digits.
+Use custom exceptions for each validation failure.
+
+
+2. Employee Registration System,Develop an employee registration portal that accepts Employee ID,
+Name, Age, Email, Mobile Number, Department, and Salary.
+Validate:
+● Employee ID must start with EMP.
+● Age must be between 21 and 60.
+● Email must belong to company.com.
+● Salary should be greater than ₹15,000.
+● Mobile number must contain exactly 10 digits.
+Throw custom exceptions for invalid data.
+
+
+3. Bank Account Opening System,Create a banking application that accepts:
+● Customer Name
+● Aadhaar Number
+● PAN Number
+● Initial Deposit
+● Mobile Number
+Validate:
+● Aadhaar must contain exactly 12 digits.
+● PAN should follow the standard format.
+● Initial deposit must be at least ₹1000.
+● Mobile number must be valid.
+Use custom exceptions for each rule.
+
+
+4. Online Shopping Checkout,A customer places an order by entering:
+● Product Name
+● Quantity
+● Price
+● Delivery Address
+● Mobile Number
+Validate:
+● Quantity > 0
+● Price > 0
+● Address should not be empty
+● Mobile number should be valid
+Calculate the total bill if all validations pass.
+
+
+
+5. Program for your Employee Access System
+Add Employee
+View Employees
+Exit
+Only HR or the Manager can add employees — otherwise an AccessDeniedException is thrown. If the
+employee array is full, an EmployeeArrayFullException is thrown. Every add attempt logs an access
+attempt in a finally block.
+
+
+6 . An ATM system where a user can withdraw, deposit, or check their balance. Throw a custom
+exception, InsufficientBalanceException, if the balance is low, and InvalidAmountException for negative or
+zero amounts. If the deposit amount is less than ₹100, also throw InvalidAmountException.Use multiple
+catch blocks and a finally block to log each transaction, and terminate after 3 invalid numeric inputs.
+
+
+7 . HR or the Manager can add/update employees. Operations methods like addEmployee, updateSalary,
+and promoteEmployee. If an unauthorized role attempts an action, throw AccessDeniedException. If the
+update would make the salary drop below minimum wage → throw InvalidSalaryException.
